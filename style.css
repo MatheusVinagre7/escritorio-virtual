@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#1b2430;color:#f2f2f2}
+header{padding:16px 24px}
+header h1{margin:0 0 6px;font-size:24px}
+main{display:flex;gap:16px;padding:0 24px 24px;flex-wrap:wrap}
+#sala{position:relative;width:640px;height:420px;background:linear-gradient(#3a4a63,#26334a);border:4px solid #111827;border-radius:8px;overflow:hidden}
+#chao{position:absolute;inset:120px 0 0;background:repeating-linear-gradient(45deg,#7a5c3e 0 24px,#6e5338 24px 48px)}
+#sala::before{content:"";position:absolute;top:24px;left:24px;width:150px;height:64px;background:#d9c27a;border:4px solid #8a6d2f;border-radius:4px}
+.agente{position:absolute;width:44px;height:64px;background:none;border:none;color:#fff;font-size:11px;cursor:pointer;text-align:center;padding:0}
+.agente .corpo{width:32px;height:40px;margin:0 auto;background:#e63946;border:2px solid #111;border-radius:6px 6px 0 0}
+.agente.selecionado .corpo{outline:3px solid #ffd60a}
+#painel{flex:1;min-width:260px;background:#243447;border-radius:8px;padding:16px}
+.botoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+button{cursor:pointer}
+.botoes button{padding:10px;border:0;border-radius:6px;background:#ffd60a;font-weight:bold}
