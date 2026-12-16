@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escritório Virtual 2D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Escritório Virtual 2D</h1>
+<p>Sala 2D estilo Habbo/MMORPG para Planejamento e Confiabilidade, com 12 agentes genéricos.</p>
+</header>
+<main>
+<section id="sala" aria-label="Sala do escritório virtual">
+<div id="chao"></div>
+<div id="agentes"></div>
+</section>
+<aside id="painel">
+<h2 id="painel-titulo">Selecione um agente</h2>
+<p id="painel-texto">Clique em um agente na sala para ver suas informações. Use as setas do teclado ou os botões abaixo para mover o agente selecionado.</p>
+<div class="botoes">
+<button type="button" data-move="up">Cima</button>
+<button type="button" data-move="down">Baixo</button>
+<button type="button" data-move="left">Esquerda</button>
+<button type="button" data-move="right">Direita</button>
+</div>
+<p id="status" aria-live="polite"></p>
+</aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
